@@ -7,6 +7,7 @@ My name is Octávio Henrique Müller Barrio, I’m in the third year of Computer
 ### 📞 Contact me!
 
 Github: https://github.com/octaviomuller
+
 Linkedin: www.linkedin.com/in/octavio-muller
 
 ## 🛰 Project Description
